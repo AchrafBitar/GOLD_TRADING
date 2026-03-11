@@ -1,0 +1,24 @@
+# GoldBot dependencies — pinned for reproducible deployments
+#
+# To update: pip install --upgrade <package> && pip freeze | grep <package>
+# MetaTrader5 is Windows-only; comment it out on non-Windows dev machines.
+
+# ── Async HTTP ────────────────────────────────────────────────────────────────
+aiohttp==3.10.11
+
+# ── Environment management ────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Data processing ───────────────────────────────────────────────────────────
+pandas==2.2.3
+numpy==1.26.4
+
+# ── Market data ───────────────────────────────────────────────────────────────
+# Windows-only. Requires MetaTrader 5 terminal to be installed and running.
+MetaTrader5==5.0.4424
+
+# ── News feed ─────────────────────────────────────────────────────────────────
+finnhub-python==2.4.20
+
+# ── AI analysis ───────────────────────────────────────────────────────────────
+openai==1.59.7
